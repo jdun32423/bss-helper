@@ -37,7 +37,7 @@ New versions install by themselves when you are not trading.
 
 The app only looks at the game window. It does not click or type in the game and never asks for your password. "Next plaza" opens another server through the normal Roblox link.
 
-Screenshots, trade history and player names stay on your PC. The key server gets your key and a PC code that does not say who you are. If you have the right to set marks for everyone, it gets those marks too.
+Screenshots, trade history and player names stay on your PC. The key server gets your key and a PC code that does not say who you are. If you have the right to set marks for everyone, it gets those marks too. If you write to the author from the app, it gets your message with the app version, screen size, errors and the item names in the trade: no pictures and no player names.
 
 This is a fan-made app. It is not made or approved by Roblox or Onett.
 
