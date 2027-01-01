@@ -19,9 +19,19 @@ Trade helper for Bee Swarm Simulator. Open a trade and it shows right away wheth
 
 ![Item catalog](pictures/catalog.png)
 
-## How to get it
+## How to start
 
-The app is not released yet.
+You need Windows and a key. Keys are given out by the author.
+
+1. **[Download BSS Helper](https://github.com/jdun32423/bss-helper/raw/main/BSS-Helper.zip)** and unpack the whole archive into a normal folder.
+2. Open `BSS Helper.exe`.
+3. Paste your key and press **Start**. The first start downloads prices and pictures, so give it a minute.
+
+<img src="pictures/key.png" width="330" alt="The key window">
+
+Windows may say "Windows protected your PC" because the app is not signed. If you trust the author: **More info**, then **Run anyway**.
+
+New versions install by themselves when you are not trading.
 
 ## Is it safe for my account?
 
