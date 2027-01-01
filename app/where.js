@@ -1,0 +1,1 @@
+export const SERVER = 'https://script.google.com/macros/s/AKfycbzDkO5EKOYttUMq5haejX4KpkcjzIQtRXsRgMGIs8dmH-w2BYcKSerEeEnKSoD7dnpw/exec', SERVER_KEY = '1657c552a9687484b4324c6efd22c16f1b2bec7dcd26597ac4ba41a7be59ceab', OWNER = 'e0f8792358d893c47016faeb3c45289ae9805c14a5791fb38820c52a49e16dcb', LIVE = 'https://raw.githubusercontent.com/jdun32423/bss-helper/main/';

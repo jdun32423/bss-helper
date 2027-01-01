@@ -1,0 +1,1 @@
+{"name": "BSS Helper", "short_name": "BSS Helper", "start_url": "./", "display": "standalone", "background_color": "#13161c", "theme_color": "#13161c", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
