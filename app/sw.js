@@ -1,5 +1,5 @@
 /* Тримає сторінку в пам'яті телефону, щоб вона відкривалась без інтернету. */
-const V = '5ab9216083df', SHELL = ['./', 'app.js', 'style.css', 'sign.js', 'where.js', 'worker.js', 'manifest.webmanifest', 'icon.png', 'data.bin'];
+const V = '65eeb11c3e5a', SHELL = ['./', 'app.js', 'style.css', 'sign.js', 'where.js', 'worker.js', 'manifest.webmanifest', 'icon.png', 'data.bin'];
 const PY = ['py/pyodide.js', 'py/pyodide.asm.js', 'py/pyodide.asm.wasm', 'py/python_stdlib.zip', 'py/pyodide-lock.json', 'py/numpy-2.2.5-cp313-cp313-pyodide_2025_0_wasm32.whl', 'py/opencv_python-4.11.0.86-cp313-cp313-pyodide_2025_0_wasm32.whl'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   await (await caches.open('bss-' + V)).addAll(SHELL.map(u => new Request(u, { cache: 'reload' })));
